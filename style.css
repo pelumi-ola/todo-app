@@ -1,0 +1,46 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  background-color: rgb(171, 16, 14);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 10rem;
+  box-shadow: 20px;
+  width: 500px;
+  height: 500px;
+  padding: 20px;
+}
+
+button {
+  background-color: rgb(37, 10, 215);
+  color: aliceblue;
+  padding: 5px 30px;
+  border-radius: 20px;
+  border: 0;
+}
+
+input {
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.addTask {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.tasklist {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: start;
+  gap: 30px;
+  margin-top: 20px;
+}
